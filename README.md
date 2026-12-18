@@ -189,7 +189,6 @@ NEXT_PUBLIC_SERVER_URL=http://localhost:4000
 ```
 
 ---
-
 ## Notes
 
 - **All room data is in-memory only.** Rooms are automatically deleted when the last user leaves.
